@@ -1,0 +1,3 @@
+# Tkinter já vem com o instalador oficial do Python para Windows.
+# Opcional: sem este pacote, o som usa o winsound (embutido no Windows).
+pygame-ce>=2.5
